@@ -1,0 +1,39 @@
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+.header{
+    background: #f4fb0;
+      color:blue;
+    padding:30px;
+}
+.hero{
+    padding:40px;
+    background:#f4f4f4;
+}
+.hero button{
+    padding:10px 20px;
+    border:none;
+    background:#2f4fb0;
+    color:white;
+    cursor:pointer;
+}
+.features{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+    padding:40px;
+}
+.box{
+    background:#eaeaea;
+    padding:20px;
+    width:200px;
+    border-radius:8px;
+}
+footer{
+    background:#222;
+    color:white;
+    padding:15px;
+}

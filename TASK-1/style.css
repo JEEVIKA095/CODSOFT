@@ -1,0 +1,60 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+}
+.navbar{
+    background: #222;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+.navbar ul{
+cursor:pointer;
+}
+.navbar li{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+.child{
+    background:#555;
+    color:white;
+    display:flex;
+    padding:50px;
+    align-items:center;
+}
+.child-text{
+    flex:1;
+}
+.child-text h1{
+    font-size:36px;
+}
+.child-text button{
+    padding:10px 20px;
+    background:#2f6df6;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+.about-img img{
+    width:20px;
+}
+.about-text h2{
+    border-bottom:3px solid #2f6df6;
+    display:inline-block;
+}
+.about-text button{
+    padding:10px 20px;
+    background:#2f6df6;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
