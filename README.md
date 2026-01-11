@@ -11,4 +11,4 @@ Task 3: Calculator.
 ## Technologies Used 
 HTML,
 CSS,
-JavaScript,
+JavaScript.
